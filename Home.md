@@ -9,6 +9,7 @@ Meeting minutes:
 * [Meeting Minutes - Jan 28 2025.pdf](https://github.com/user-attachments/files/18579516/Meeting.Minutes.-.Jan.28.2025.pdf)  
 * [Meeting Minutes - Feb 3 2025.pdf](https://github.com/user-attachments/files/18649264/Meeting.Minutes.-.Feb.3.2025.pdf)
 * [Meeting Minutes - Feb 10 2025.pdf](https://github.com/user-attachments/files/18741942/Meeting.Minutes.-.Feb.10.2025.pdf)
+* [Meeting Minutes - Feb 17 2025.pdf](https://github.com/user-attachments/files/18833928/Meeting.Minutes.-.Feb.17.2025.pdf)
 
 
 
