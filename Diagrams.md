@@ -20,7 +20,7 @@
 ![image](https://github.com/user-attachments/assets/549a5e8d-3d90-4f45-934f-806a012a4016)
 <br>
 
-## Feature: Pomodoro Timer
+## Feature: General/Pomodoro Timer
 ### Task: Run Timer
 ![image](https://github.com/user-attachments/assets/755dfd59-9d5e-4577-bb0a-8ee7d4173cde)
 
