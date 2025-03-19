@@ -1,4 +1,4 @@
-Welcome to the 4350-placeholder wiki!
+Welcome to the Yearn2Learn (COMP 4350) wiki!
 
 Here is a compilation of:
 Meeting minutes:
@@ -14,4 +14,5 @@ Meeting minutes:
 * [Meeting Minutes - Mar 3 2025.pdf](https://github.com/user-attachments/files/19061774/Meeting.Minutes.-.Mar.3.2025.pdf)
 * [Meeting Minutes - Mar 11 2025.pdf](https://github.com/user-attachments/files/19196619/Meeting.Minutes.-.Mar.11.2025.pdf)
 * [Meeting Minutes - Mar 17 2025.pdf](https://github.com/user-attachments/files/19299862/Meeting.Minutes.-.Mar.17.2025.pdf)
+* [Meeting Minutes - Mar 19 2025.pdf](https://github.com/user-attachments/files/19352367/Meeting.Minutes.-.Mar.19.2025.pdf)
 </details>
