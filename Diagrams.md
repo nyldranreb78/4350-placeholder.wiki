@@ -23,4 +23,12 @@
 ## Feature: General/Pomodoro Timer
 ### Task: Run Timer
 ![image](https://github.com/user-attachments/assets/755dfd59-9d5e-4577-bb0a-8ee7d4173cde)
+<br>
 
+## Feature: Task Manager
+### Task: Create Task
+![Diagram-TaskManagementCreation](https://github.com/user-attachments/assets/8e409fcf-1da9-4ecc-a138-0c9cf22f9f87)
+### Task: Edit Task
+![Diagram-TaskManagementEdit](https://github.com/user-attachments/assets/2c30fb67-6728-4f75-89b5-bf64c0c74101)
+### Task: Delete Task
+![Diagram-TaskManagementDelete](https://github.com/user-attachments/assets/5ee0cfec-5cc6-48e3-8f39-3e05298ee87b)
