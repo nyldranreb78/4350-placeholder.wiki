@@ -32,3 +32,13 @@
 ![Diagram-TaskManagementEdit](https://github.com/user-attachments/assets/2c30fb67-6728-4f75-89b5-bf64c0c74101)
 ### Task: Delete Task
 ![Diagram-TaskManagementDelete](https://github.com/user-attachments/assets/5ee0cfec-5cc6-48e3-8f39-3e05298ee87b)
+
+## Feature: Flashcards
+### Task: Create Flashcard
+![Diagram-FlashcardCreation](https://github.com/user-attachments/assets/38f90af8-e669-4d44-922f-425bf88dfa8f)
+### Task: Delete Flashcard
+![Diagram-FlashcardDelete](https://github.com/user-attachments/assets/3a50d5e4-5030-45d5-8588-592044030f2d)
+### Task: Edit Flashcard
+![Diagram-FlashcardEdit](https://github.com/user-attachments/assets/cc03bde4-561c-4ae9-b109-53d3913d4db4)
+### Task: View Flashcard
+![Diagram-FlashcardView](https://github.com/user-attachments/assets/818e8eca-cf3f-4a02-920e-ab049f3e48ea)
