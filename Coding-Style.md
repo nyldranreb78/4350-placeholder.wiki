@@ -1,5 +1,5 @@
 * For Vue code style, spacing, and structuring, we are using the Prettier Formatter (https://prettier.io/docs/rationale)
-* For naming conventions, we are using a select mix of Vue.js conventions (https://eslint.vuejs.org/rules/component-definition-name-casing.html) such as:
+* For naming conventions, we are using a select mix of basic Vue.js conventions (https://eslint.vuejs.org/rules/component-definition-name-casing.html) such as:
   - `.vue` components should be multi-worded and in `PascalCase`
     - e.g. `DynamicTimer.vue`
     - Note that `App.vue` is an exception
