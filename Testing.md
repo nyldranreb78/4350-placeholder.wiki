@@ -1,12 +1,12 @@
 # Test Plan
 ## Update History:
-Sprint 2: 
+- Sprint 2: 
 [Team 5 - Test Plan.pdf](https://github.com/user-attachments/files/19399235/Team.5.-.Test.Plan.pdf)
 
-Sprint 3:
-[Team 5-Test Plan.pdf](https://github.com/user-attachments/files/19395493/Team.5-Test.Plan.pdf)
+- Sprint 3:
+[Team 5 - Test Plan.pdf](https://github.com/user-attachments/files/19395493/Team.5-Test.Plan.pdf)
 
-Sprint 4:
+- Sprint 4:
 [Team 5 - Test.Plan.pdf](https://github.com/user-attachments/files/19510172/Team.5.-.Test.Plan.1.pdf)
 
 ## Note:
@@ -41,6 +41,6 @@ As seen from the `iteration` portion of the report, we are averaging **6.48 iter
 
 - More information on all the load we have tested can be found in our source code at `server/loadTest/script.js`
 - You may run this test by downloading `Grafana k6` (https://grafana.com/docs/k6/latest/set-up/install-k6/?pg=get&plcmt=selfmanaged-box10-cta1), navigating to the `loadTest` folder, and entering `k6 run script.js` in a CMD console.
-  - Note: On each test, in the `export` statement, we commented out the functions (representing features) that we were not testing.
+  - Note: we ran the k6 script 4 times, one for each feature. On every iteration of the load testing, in the `export` statement, we commented out the functions (representing features) that we were not testing.
 
 <br>
